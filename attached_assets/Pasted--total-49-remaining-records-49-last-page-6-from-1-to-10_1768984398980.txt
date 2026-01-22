@@ -1,0 +1,719 @@
+{
+  "total": 49,
+  "remaining_records": 49,
+  "last_page": 6,
+  "from": 1,
+  "to": 10,
+  "data": [
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 3.2,
+            "outcome_id": "333208834",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.75,
+            "outcome_id": "333208835",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 2.15,
+            "outcome_id": "333208836",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 441,
+      "name": "Galatasaray SK v Atlético de Madrid",
+      "match_id": 12942597,
+      "date": "2026-01-21 20:45:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Galatasaray SK",
+      "away_team": "Atlético de Madrid",
+      "highlights_priority": 8000,
+      "upcoming_priority": 0,
+      "boosted_priority": 49,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 219
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.75,
+            "outcome_id": "333209827",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.7,
+            "outcome_id": "333209828",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 5,
+            "outcome_id": "333209829",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 423,
+      "name": "Atalanta v Athletic Bilbao",
+      "match_id": 12942599,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Atalanta",
+      "away_team": "Athletic Bilbao",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 48,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 234
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.12,
+            "outcome_id": "333206092",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 9.75,
+            "outcome_id": "333206093",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 22,
+            "outcome_id": "333206094",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 413,
+      "name": "FC Bayern München v Union Saint Gilloise",
+      "match_id": 12942600,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "FC Bayern München",
+      "away_team": "Union Saint Gilloise",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 47,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 231
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.13,
+            "outcome_id": "333211928",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 9.5,
+            "outcome_id": "333211929",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 21,
+            "outcome_id": "333211930",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 443,
+      "name": "Chelsea v Paphos FC",
+      "match_id": 12942601,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Chelsea",
+      "away_team": "Paphos FC",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 46,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 236
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.75,
+            "outcome_id": "333212698",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.7,
+            "outcome_id": "333212699",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 5,
+            "outcome_id": "333212700",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 373,
+      "name": "Juventus v Benfica",
+      "match_id": 12942602,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Juventus",
+      "away_team": "Benfica",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 45,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 224
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 3.7,
+            "outcome_id": "333207863",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.9,
+            "outcome_id": "333207864",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 1.95,
+            "outcome_id": "333207865",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 421,
+      "name": "Olympique Marseille v Liverpool",
+      "match_id": 12942603,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Olympique Marseille",
+      "away_team": "Liverpool",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 44,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 224
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 8.5,
+            "outcome_id": "333216254",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 5.75,
+            "outcome_id": "333216255",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 1.35,
+            "outcome_id": "333216256",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 391,
+      "name": "SK Slavia Praha v FC Barcelona",
+      "match_id": 12942605,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "SK Slavia Praha",
+      "away_team": "FC Barcelona",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 43,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 227
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.35,
+            "outcome_id": "333210249",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 5.5,
+            "outcome_id": "333210250",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 8.25,
+            "outcome_id": "333210251",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "UEFA Champions League",
+      "sport_id": 1,
+      "game_id": 442,
+      "name": "Newcastle United v PSV Eindhoven",
+      "match_id": 12942604,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 19,
+      "status": 0,
+      "market_name": "",
+      "country": "Europe",
+      "category_id": 6,
+      "home_team": "Newcastle United",
+      "away_team": "PSV Eindhoven",
+      "highlights_priority": 7900,
+      "upcoming_priority": 0,
+      "boosted_priority": 42,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 231
+      },
+      "weight": 9501
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 1.75,
+            "outcome_id": "341204943",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.6,
+            "outcome_id": "341204944",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 4.9,
+            "outcome_id": "341204945",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "England Championship",
+      "sport_id": 1,
+      "game_id": 270,
+      "name": "Watford v Portsmouth",
+      "match_id": 12531055,
+      "date": "2026-01-21 22:45:00",
+      "tournament_id": 63,
+      "status": 0,
+      "market_name": "",
+      "country": "England",
+      "category_id": 3795032,
+      "home_team": "Watford",
+      "away_team": "Portsmouth",
+      "highlights_priority": 7800,
+      "upcoming_priority": 0,
+      "boosted_priority": 41,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 154
+      },
+      "weight": 96
+    },
+    {
+      "producer_id": 3,
+      "producer_status": 0,
+      "highlight_market": {
+        "handicap": false,
+        "market_id": 2,
+        "market_name": "1 X 2",
+        "outcomes": [
+          {
+            "active": 1,
+            "alias": "1",
+            "odds": 3.05,
+            "outcome_id": "341208108",
+            "outcome_name": "1",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "X",
+            "odds": 3.25,
+            "outcome_id": "341208109",
+            "outcome_name": "X",
+            "probability": 0
+          },
+          {
+            "active": 1,
+            "alias": "2",
+            "odds": 2.4,
+            "outcome_id": "341208110",
+            "outcome_name": "2",
+            "probability": 0
+          }
+        ],
+        "specifier": "",
+        "status": 0,
+        "status_name": "Open"
+      },
+      "tournament": "England Championship",
+      "sport_id": 1,
+      "game_id": 246,
+      "name": "Stoke City v Middlesbrough",
+      "match_id": 12531054,
+      "date": "2026-01-21 23:00:00",
+      "tournament_id": 63,
+      "status": 0,
+      "market_name": "",
+      "country": "England",
+      "category_id": 3795032,
+      "home_team": "Stoke City",
+      "away_team": "Middlesbrough",
+      "highlights_priority": 7700,
+      "upcoming_priority": 0,
+      "boosted_priority": 40,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 0,
+        "event_prefix": "",
+        "sport_id": 0,
+        "status": 0,
+        "status_name": "not_started",
+        "home_score": "",
+        "away_score": "",
+        "match_status": "",
+        "status_code": 0,
+        "event_time": "",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 161
+      },
+      "weight": 96
+    }
+  ]
+}

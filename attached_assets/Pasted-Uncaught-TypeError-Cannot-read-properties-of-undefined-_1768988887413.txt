@@ -1,0 +1,48 @@
+Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+    at OddsTable.tsx:217:42
+    at Array.map (<anonymous>)
+    at MatchRow (OddsTable.tsx:210:35)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=76b952d3:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=76b952d3:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=76b952d3:15924:22)
+    at HTMLUnknownElement.callCallback2 (chunk-R6S4VRB5.js?v=76b952d3:3674:22)
+    at Object.invokeGuardedCallbackDev (chunk-R6S4VRB5.js?v=76b952d3:3699:24)
+    at invokeGuardedCallback (chunk-R6S4VRB5.js?v=76b952d3:3733:39)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=76b952d3:19765:15)Understand this error
+chunk-R6S4VRB5.js?v=76b952d3:14032 The above error occurred in the <MatchRow> component:
+
+    at MatchRow (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/components/OddsTable.tsx:58:21)
+    at tbody
+    at table
+    at div
+    at OddsTable (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/components/OddsTable.tsx:696:44)
+    at div
+    at div
+    at Index (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/pages/Index.tsx:39:43)
+    at RenderedRoute (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4088:5)
+    at Routes (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4558:5)
+    at Router (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4501:15)
+    at BrowserRouter (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:5247:5)
+    at BetSettlementProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/contexts/BetSettlementContext.tsx:29:41)
+    at VirtualBetslipProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/contexts/VirtualBetslipContext.tsx:28:42)
+    at BetslipProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/contexts/BetslipContext.tsx:28:35)
+    at AuthProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/src/contexts/AuthContext.tsx:33:32)
+    at Provider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/chunk-IYRVR4LC.js?v=76b952d3:38:15)
+    at TooltipProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=76b952d3:62:5)
+    at QueryClientProvider (https://882b92b9-f0d3-4c4c-af4f-b7640aa1c41d-00-1qohthm1cauw8.janeway.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=76b952d3:2934:3)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+logCapturedError @ chunk-R6S4VRB5.js?v=76b952d3:14032Understand this error
+chunk-R6S4VRB5.js?v=76b952d3:19413 Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+    at OddsTable.tsx:217:42
+    at Array.map (<anonymous>)
+    at MatchRow (OddsTable.tsx:210:35)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=76b952d3:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=76b952d3:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=76b952d3:15924:22)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=76b952d3:19753:22)
+    at performUnitOfWork (chunk-R6S4VRB5.js?v=76b952d3:19198:20)
+    at workLoopSync (chunk-R6S4VRB5.js?v=76b952d3:19137:13)
+    at renderRootSync (chunk-R6S4VRB5.js?v=76b952d3:19116:15)Understand this error

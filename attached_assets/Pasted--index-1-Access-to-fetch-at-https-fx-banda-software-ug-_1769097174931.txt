@@ -1,0 +1,65 @@
+(index):1 Access to fetch at 'https://fx.banda.software/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.Understand this error
+fx.banda.software/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: net::ERR_FAILEDUnderstand this error
+(index):1 <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">Understand this warning
+(index):1 Access to fetch at 'https://fx.banda.software/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.Understand this error
+fx.banda.software/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: net::ERR_FAILEDUnderstand this error
+(index):1 Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.
+(index):1 Access to fetch at 'https://www.fortebet.ug/api/web/v1/virtual-soccer/offer' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.fortebet.ug/' that is not equal to the supplied origin. Have the server send the header with a valid value.Understand this error
+www.fortebet.ug/api/web/v1/virtual-soccer/offer:1  Failed to load resource: net::ERR_FAILEDUnderstand this error
+index-B-lu-g8P.js:3595 Offer fetch error TypeError: Failed to fetch
+    at index-B-lu-g8P.js:3595:13277
+(anonymous) @ index-B-lu-g8P.js:3595Understand this error
+(index):1 Access to fetch at 'https://www.fortebet.ug/api/web/v1/virtual-soccer/results' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.fortebet.ug/' that is not equal to the supplied origin. Have the server send the header with a valid value.Understand this error
+www.fortebet.ug/api/web/v1/virtual-soccer/results:1  Failed to load resource: net::ERR_FAILEDUnderstand this error
+index-B-lu-g8P.js:3595 Results fetch error TypeError: Failed to fetch
+    at index-B-lu-g8P.js:3595:14050
+(anonymous) @ index-B-lu-g8P.js:3595Understand this error
+index-B-lu-g8P.js:3595 Firebase Realtime Database connected
+/virtual:1 Access to fetch at 'https://www.fortebet.ug/api/web/v1/virtual-soccer/offer' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.fortebet.ug/' that is not equal to the supplied origin. Have the server send the header with a valid value.Understand this error
+index-B-lu-g8P.js:3595  GET https://www.fortebet.ug/api/web/v1/virtual-soccer/offer net::ERR_FAILED 200 (OK)
+(anonymous) @ index-B-lu-g8P.js:3595
+await in (anonymous)
+(anonymous) @ index-B-lu-g8P.js:3595
+Hd @ index-B-lu-g8P.js:40
+ci @ index-B-lu-g8P.js:40
+$R @ index-B-lu-g8P.js:40
+Ls @ index-B-lu-g8P.js:40
+Zy @ index-B-lu-g8P.js:40
+Is @ index-B-lu-g8P.js:38
+(anonymous) @ index-B-lu-g8P.js:40Understand this error
+index-B-lu-g8P.js:3595 Offer fetch error TypeError: Failed to fetch
+    at index-B-lu-g8P.js:3595:13277
+(anonymous) @ index-B-lu-g8P.js:3595
+await in (anonymous)
+(anonymous) @ index-B-lu-g8P.js:3595
+Hd @ index-B-lu-g8P.js:40
+ci @ index-B-lu-g8P.js:40
+$R @ index-B-lu-g8P.js:40
+Ls @ index-B-lu-g8P.js:40
+Zy @ index-B-lu-g8P.js:40
+Is @ index-B-lu-g8P.js:38
+(anonymous) @ index-B-lu-g8P.js:40Understand this error
+/virtual:1 Access to fetch at 'https://www.fortebet.ug/api/web/v1/virtual-soccer/results' from origin 'https://betmali-ug.vercel.app' has been blocked by CORS policy: The 'Access-Control-Allow-Origin' header has a value 'https://www.fortebet.ug/' that is not equal to the supplied origin. Have the server send the header with a valid value.Understand this error
+index-B-lu-g8P.js:3595  GET https://www.fortebet.ug/api/web/v1/virtual-soccer/results net::ERR_FAILED 200 (OK)
+(anonymous) @ index-B-lu-g8P.js:3595
+await in (anonymous)
+(anonymous) @ index-B-lu-g8P.js:3595
+Hd @ index-B-lu-g8P.js:40
+ci @ index-B-lu-g8P.js:40
+$R @ index-B-lu-g8P.js:40
+Ls @ index-B-lu-g8P.js:40
+Zy @ index-B-lu-g8P.js:40
+Is @ index-B-lu-g8P.js:38
+(anonymous) @ index-B-lu-g8P.js:40Understand this error
+index-B-lu-g8P.js:3595 Results fetch error TypeError: Failed to fetch
+    at index-B-lu-g8P.js:3595:14050
+(anonymous) @ index-B-lu-g8P.js:3595
+await in (anonymous)
+(anonymous) @ index-B-lu-g8P.js:3595
+Hd @ index-B-lu-g8P.js:40
+ci @ index-B-lu-g8P.js:40
+$R @ index-B-lu-g8P.js:40
+Ls @ index-B-lu-g8P.js:40
+Zy @ index-B-lu-g8P.js:40
+Is @ index-B-lu-g8P.js:38
+(anonymous) @ index-B-lu-g8P.js:40Understand this error

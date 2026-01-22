@@ -1,0 +1,430 @@
+Firebase Realtime Database disconnected
+(anonymous) @ index-DEsnwiqj.js:3595Understand this warning
+content.js:2 Content script loaded
+share-modal.js:1 Uncaught TypeError: Cannot read properties of null (reading 'addEventListener')
+    at share-modal.js:1:135Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/api/fortebet/offer:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+/api/fortebet/results:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+?section=upcoming&upcoming=1:1 <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes">Understand this warning
+?section=upcoming&upcoming=1:1 Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.
+index-DEsnwiqj.js:3595 Firebase Realtime Database connected
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=1&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=0&today=1&match_live_status=1:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+w @ index-DEsnwiqj.js:3647
+r @ index-DEsnwiqj.js:3661
+onClick @ index-DEsnwiqj.js:3661
+sP @ index-DEsnwiqj.js:37
+iP @ index-DEsnwiqj.js:37
+aP @ index-DEsnwiqj.js:37
+Ny @ index-DEsnwiqj.js:37
+K_ @ index-DEsnwiqj.js:37
+(anonymous) @ index-DEsnwiqj.js:37
+Bg @ index-DEsnwiqj.js:40
+v_ @ index-DEsnwiqj.js:37
+wh @ index-DEsnwiqj.js:37
+mg @ index-DEsnwiqj.js:37
+NP @ index-DEsnwiqj.js:37Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0:1  Failed to load resource: the server responded with a status of 404 ()Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+index-DEsnwiqj.js:3647  GET https://betmali-ug.vercel.app/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0 404 (Not Found)
+(anonymous) @ index-DEsnwiqj.js:3647
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+index-DEsnwiqj.js:3647  GET https://betmali-ug.vercel.app/ug/v2/highlights/1?page=1&per_page=50&boosted=0&highlight_market_id=0&tournament_id=0&category_id=0&upcoming=1&today=0&match_live_status=0 404 (Not Found)
+(anonymous) @ index-DEsnwiqj.js:3647
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error
+index-DEsnwiqj.js:3647 Fetch failed with status: 404
+(anonymous) @ index-DEsnwiqj.js:3647
+await in (anonymous)
+(anonymous) @ index-DEsnwiqj.js:3647Understand this error

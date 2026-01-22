@@ -1,0 +1,222 @@
+{
+  "total": 3,
+  "remaining_records": 3,
+  "last_page": 1,
+  "from": 1,
+  "to": 3,
+  "data": [
+    {
+      "producer_id": 1,
+      "producer_status": 0,
+      "highlight_market": {
+        "market_name": "1 X 2",
+        "market_id": 2,
+        "specifier": "",
+        "status_name": "Open",
+        "status": 0,
+        "outcomes": [
+          {
+            "alias": "1",
+            "outcome_name": "1",
+            "outcome_id": "343552650",
+            "odds": 2.4,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "X",
+            "outcome_name": "X",
+            "outcome_id": "343552651",
+            "odds": 3.3,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "2",
+            "outcome_name": "2",
+            "outcome_id": "343552652",
+            "odds": 2.65,
+            "active": 1,
+            "probability": 0
+          }
+        ],
+        "handicap": false
+      },
+      "tournament": "India Bengal Super League",
+      "sport_id": 1,
+      "game_id": 1266,
+      "name": "Kopa Tigers Birbhum v Medinipur",
+      "match_id": 13428223,
+      "date": "2026-01-22 10:30:00",
+      "tournament_id": 23993,
+      "status": 1,
+      "market_name": "",
+      "country": "India",
+      "category_id": 156,
+      "home_team": "Kopa Tigers Birbhum",
+      "away_team": "Medinipur",
+      "highlights_priority": 0,
+      "upcoming_priority": 0,
+      "boosted_priority": 0,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 13428223,
+        "event_prefix": "gs",
+        "sport_id": 10,
+        "status": 1,
+        "status_name": "FirstHalf",
+        "home_score": "1",
+        "away_score": "0",
+        "match_status": "FirstHalf",
+        "status_code": 1,
+        "event_time": "25:48",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 11
+      },
+      "weight": 2
+    },
+    {
+      "producer_id": 1,
+      "producer_status": 0,
+      "highlight_market": {
+        "market_name": "1 X 2",
+        "market_id": 2,
+        "specifier": "",
+        "status_name": "Open",
+        "status": 0,
+        "outcomes": [
+          {
+            "alias": "1",
+            "outcome_name": "1",
+            "outcome_id": "343552532",
+            "odds": 1.25,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "X",
+            "outcome_name": "X",
+            "outcome_id": "343552533",
+            "odds": 4.5,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "2",
+            "outcome_name": "2",
+            "outcome_id": "343552534",
+            "odds": 13,
+            "active": 1,
+            "probability": 0
+          }
+        ],
+        "handicap": false
+      },
+      "tournament": "Vietnam Championship U19",
+      "sport_id": 1,
+      "game_id": 1567,
+      "name": "Ha Noi U19 v Hong Linh Ha Tinh U19",
+      "match_id": 13453473,
+      "date": "2026-01-22 10:30:00",
+      "tournament_id": 5726,
+      "status": 1,
+      "market_name": "",
+      "country": "Vietnam",
+      "category_id": 172,
+      "home_team": "Ha Noi U19",
+      "away_team": "Hong Linh Ha Tinh U19",
+      "highlights_priority": 0,
+      "upcoming_priority": 0,
+      "boosted_priority": 0,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 13453473,
+        "event_prefix": "gs",
+        "sport_id": 10,
+        "status": 1,
+        "status_name": "FirstHalf",
+        "home_score": "1",
+        "away_score": "0",
+        "match_status": "FirstHalf",
+        "status_code": 1,
+        "event_time": "37:03",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 10
+      },
+      "weight": 2
+    },
+    {
+      "producer_id": 1,
+      "producer_status": 0,
+      "highlight_market": {
+        "market_name": "1 X 2",
+        "market_id": 2,
+        "specifier": "",
+        "status_name": "Open",
+        "status": 0,
+        "outcomes": [
+          {
+            "alias": "1",
+            "outcome_name": "1",
+            "outcome_id": "343552511",
+            "odds": 1.85,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "X",
+            "outcome_name": "X",
+            "outcome_id": "343552512",
+            "odds": 2.85,
+            "active": 1,
+            "probability": 0
+          },
+          {
+            "alias": "2",
+            "outcome_name": "2",
+            "outcome_id": "343552513",
+            "odds": 4.75,
+            "active": 1,
+            "probability": 0
+          }
+        ],
+        "handicap": false
+      },
+      "tournament": "Vietnam Championship U19",
+      "sport_id": 1,
+      "game_id": 1716,
+      "name": "The Cong Viettel I U19 v PVF U19",
+      "match_id": 13453472,
+      "date": "2026-01-22 10:30:00",
+      "tournament_id": 5726,
+      "status": 1,
+      "market_name": "",
+      "country": "Vietnam",
+      "category_id": 172,
+      "home_team": "The Cong Viettel I U19",
+      "away_team": "PVF U19",
+      "highlights_priority": 0,
+      "upcoming_priority": 0,
+      "boosted_priority": 0,
+      "src": "gs",
+      "fixture_status": {
+        "event_id": 13453472,
+        "event_prefix": "gs",
+        "sport_id": 10,
+        "status": 1,
+        "status_name": "FirstHalf",
+        "home_score": "0",
+        "away_score": "0",
+        "match_status": "FirstHalf",
+        "status_code": 1,
+        "event_time": "36:22",
+        "home_penalty_score": 0,
+        "away_penalty_score": 0,
+        "markets": 9
+      },
+      "weight": 2
+    }
+  ]
+}

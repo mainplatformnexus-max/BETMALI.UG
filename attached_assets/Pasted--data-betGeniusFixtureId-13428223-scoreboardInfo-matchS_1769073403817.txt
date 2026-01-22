@@ -1,0 +1,623 @@
+{
+  "data": {
+    "betGeniusFixtureId": "13428223",
+    "scoreboardInfo": {
+      "matchStatus": "InPlay",
+      "currentPhase": "SecondHalf",
+      "penaltiesPhase": false,
+      "phase": "66' ",
+      "awayScore": 1,
+      "homeScore": 2,
+      "startTimesFirstHalf": "2026-01-22T07:42:29.702+00:00",
+      "startTimesSecondHalf": "2026-01-22T08:48:49.115+00:00",
+      "startTimesExtraTimeFirstHalf": "",
+      "startTimesExtraTimeSecondHalf": ""
+    },
+    "matchInfo": {
+      "roundId": "1419944",
+      "roundName": "Group Stage",
+      "scheduledStartTime": "2026-01-22T07:30:00+00:00",
+      "venueName": null,
+      "seasonId": "169278",
+      "seasonName": "2025/2026 India India Bengal Super League",
+      "homeTeam": {
+        "fullName": "Kopa Tigers Birbhum",
+        "competitorId": "1715594",
+        "details": {
+          "abbreviation": "KOP"
+        }
+      },
+      "awayTeam": {
+        "fullName": "Medinipur",
+        "competitorId": "1715597",
+        "details": {
+          "abbreviation": "MED"
+        }
+      },
+      "playedPhases": [
+        "H1",
+        "H2",
+        "HL"
+      ]
+    },
+    "playByPlayInfo": {
+      "H2": [
+        {
+          "id": "545",
+          "type": "ThrowIn",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "Attack"
+          },
+          "timestamp": "2026-01-22T09:09:54.545",
+          "gameTime": "01:06:05",
+          "hasDetails": true,
+          "clock": "67"
+        },
+        {
+          "id": "543",
+          "type": "ThrowIn",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Attack"
+          },
+          "timestamp": "2026-01-22T09:09:37.045",
+          "gameTime": "01:05:47",
+          "hasDetails": true,
+          "clock": "66"
+        },
+        {
+          "id": "541",
+          "type": "Shot",
+          "subType": "Blocked",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null,
+            "blocked": true,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": false,
+            "hitWoodwork": false,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T09:09:27.805",
+          "gameTime": "01:05:38",
+          "hasDetails": true,
+          "clock": "66"
+        },
+        {
+          "id": "536",
+          "type": "Shot",
+          "subType": "Blocked",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null,
+            "blocked": true,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": false,
+            "hitWoodwork": false,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T09:08:38.175",
+          "gameTime": "01:04:49",
+          "hasDetails": true,
+          "clock": "65"
+        },
+        {
+          "id": "535",
+          "type": "Corner",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "awardedGameTime": "01:04:46",
+            "awardedAtUtcTimestamp": "2026-01-22T09:08:35.375Z"
+          },
+          "timestamp": "2026-01-22T09:09:11.735",
+          "gameTime": "01:05:22",
+          "hasDetails": false,
+          "clock": "66"
+        },
+        {
+          "id": "533",
+          "type": "Card",
+          "subType": "Yellow",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "type": "Yellow",
+            "player": null
+          },
+          "timestamp": "2026-01-22T09:07:52.175",
+          "gameTime": "01:03:41",
+          "hasDetails": false,
+          "clock": "64"
+        },
+        {
+          "id": "532",
+          "type": "FreeKick",
+          "subType": "DangerousAttack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "DangerousAttack",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T09:07:42.155",
+          "gameTime": "01:03:53",
+          "hasDetails": true,
+          "clock": "64"
+        },
+        {
+          "id": "527",
+          "type": "KickOff",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null
+          },
+          "timestamp": "2026-01-22T09:06:46.855",
+          "gameTime": "01:02:57",
+          "hasDetails": false,
+          "clock": "63"
+        },
+        {
+          "id": "526",
+          "type": "Goal",
+          "subType": null,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "isOwn": false,
+            "player": null,
+            "penalty": false,
+            "bodyPart": null,
+            "location": null,
+            "assistingPlayer": null
+          },
+          "timestamp": "2026-01-22T09:06:18.215",
+          "gameTime": "01:02:29",
+          "hasDetails": false,
+          "clock": "63"
+        },
+        {
+          "id": "525",
+          "type": "Shot",
+          "subType": "OnTarget",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "player": null,
+            "blocked": null,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": true,
+            "hitWoodwork": null,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T09:06:18.215",
+          "gameTime": "01:02:29",
+          "hasDetails": false,
+          "clock": "63"
+        },
+        {
+          "id": "522",
+          "type": "GoalKick",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+
+          },
+          "timestamp": "2026-01-22T09:05:52.675",
+          "gameTime": "01:02:03",
+          "hasDetails": false,
+          "clock": "63"
+        },
+        {
+          "id": "520",
+          "type": "Shot",
+          "subType": null,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "player": null,
+            "blocked": false,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": false,
+            "hitWoodwork": false,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T09:05:50.155",
+          "gameTime": "01:02:01",
+          "hasDetails": true,
+          "clock": "63"
+        },
+        {
+          "id": "516",
+          "type": "Shot",
+          "subType": null,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null,
+            "blocked": null,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": null,
+            "hitWoodwork": null,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T09:05:19.775",
+          "gameTime": "01:01:30",
+          "hasDetails": false,
+          "clock": "62"
+        },
+        {
+          "id": "511",
+          "type": "ThrowIn",
+          "subType": "DangerousAttack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "DangerousAttack"
+          },
+          "timestamp": "2026-01-22T09:04:50.695",
+          "gameTime": "01:01:01",
+          "hasDetails": true,
+          "clock": "62"
+        },
+        {
+          "id": "501",
+          "type": "GoalKick",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+
+          },
+          "timestamp": "2026-01-22T09:02:41.333",
+          "gameTime": "00:58:52",
+          "hasDetails": false,
+          "clock": "59"
+        },
+        {
+          "id": "493",
+          "type": "ThrowIn",
+          "subType": "DangerousAttack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "DangerousAttack"
+          },
+          "timestamp": "2026-01-22T09:01:26.613",
+          "gameTime": "00:57:37",
+          "hasDetails": true,
+          "clock": "58"
+        },
+        {
+          "id": "489",
+          "type": "FreeKick",
+          "subType": "Unknown",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Unknown",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T09:00:47.771",
+          "gameTime": "00:56:58",
+          "hasDetails": true,
+          "clock": "57"
+        },
+        {
+          "id": "480",
+          "type": "Substitution",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "in": {
+              "id": null,
+              "name": null
+            },
+            "out": {
+              "id": null,
+              "name": null
+            }
+          },
+          "timestamp": "2026-01-22T08:58:52.321",
+          "gameTime": "00:55:03",
+          "hasDetails": false,
+          "clock": "56"
+        },
+        {
+          "id": "473",
+          "type": "GoalKick",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+
+          },
+          "timestamp": "2026-01-22T08:57:29.493",
+          "gameTime": "00:53:40",
+          "hasDetails": false,
+          "clock": "54"
+        },
+        {
+          "id": "462",
+          "type": "Offside",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null
+          },
+          "timestamp": "2026-01-22T08:56:24.703",
+          "gameTime": "00:52:34",
+          "hasDetails": false,
+          "clock": "53"
+        },
+        {
+          "id": "461",
+          "type": "FreeKick",
+          "subType": "Unknown",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "Unknown",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T08:56:24.093",
+          "gameTime": "00:52:34",
+          "hasDetails": true,
+          "clock": "53"
+        },
+        {
+          "id": "451",
+          "type": "ThrowIn",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Attack"
+          },
+          "timestamp": "2026-01-22T08:55:01.933",
+          "gameTime": "00:51:12",
+          "hasDetails": true,
+          "clock": "52"
+        },
+        {
+          "id": "446",
+          "type": "ThrowIn",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Attack"
+          },
+          "timestamp": "2026-01-22T08:54:33.423",
+          "gameTime": "00:50:44",
+          "hasDetails": true,
+          "clock": "51"
+        },
+        {
+          "id": "442",
+          "type": "FreeKick",
+          "subType": "Unknown",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Unknown",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T08:54:02.326",
+          "gameTime": "00:50:13",
+          "hasDetails": true,
+          "clock": "51"
+        },
+        {
+          "id": "434",
+          "type": "FreeKick",
+          "subType": "Unknown",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "Unknown",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T08:53:07.173",
+          "gameTime": "00:49:18",
+          "hasDetails": true,
+          "clock": "50"
+        },
+        {
+          "id": "421",
+          "type": "Offside",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "player": null
+          },
+          "timestamp": "2026-01-22T08:51:46.061",
+          "gameTime": "00:47:56",
+          "hasDetails": false,
+          "clock": "48"
+        },
+        {
+          "id": "420",
+          "type": "FreeKick",
+          "subType": "Unknown",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "state": "Unknown",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T08:51:45.433",
+          "gameTime": "00:47:56",
+          "hasDetails": true,
+          "clock": "48"
+        },
+        {
+          "id": "416",
+          "type": "ThrowIn",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "Attack"
+          },
+          "timestamp": "2026-01-22T08:51:08.17",
+          "gameTime": "00:47:19",
+          "hasDetails": true,
+          "clock": "48"
+        },
+        {
+          "id": "413",
+          "type": "FreeKick",
+          "subType": "Attack",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+            "state": "Attack",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "timestamp": "2026-01-22T08:50:44.193",
+          "gameTime": "00:46:55",
+          "hasDetails": true,
+          "clock": "47"
+        },
+        {
+          "id": "409",
+          "type": "GoalKick",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715597",
+          "actionDetails": {
+
+          },
+          "timestamp": "2026-01-22T08:49:57.293",
+          "gameTime": "00:46:08",
+          "hasDetails": false,
+          "clock": "47"
+        },
+        {
+          "id": "407",
+          "type": "Shot",
+          "subType": null,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null,
+            "blocked": false,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": false,
+            "hitWoodwork": false,
+            "savedByGoalkeeper": null
+          },
+          "timestamp": "2026-01-22T08:49:52.813",
+          "gameTime": "00:46:03",
+          "hasDetails": true,
+          "clock": "47"
+        },
+        {
+          "id": "399",
+          "type": "KickOff",
+          "subType": "",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": "1715594",
+          "actionDetails": {
+            "player": null
+          },
+          "timestamp": "2026-01-22T08:48:49.119",
+          "gameTime": "00:45:00",
+          "hasDetails": false,
+          "clock": "46"
+        },
+        {
+          "id": "398",
+          "type": "PhaseChanged",
+          "subType": "StartSH",
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "teamId": null,
+          "actionDetails": {
+
+          },
+          "timestamp": "2026-01-22T08:48:49.115",
+          "gameTime": "00:45:00",
+          "hasDetails": false,
+          "clock": "46"
+        }
+      ]
+    }
+  },
+  "sport": "Football",
+  "sportId": "10",
+  "competitionId": "23993",
+  "availableTabs": {
+    "court": true,
+    "teamStats": true,
+    "playByPlay": true,
+    "lineups": false
+  }
+}

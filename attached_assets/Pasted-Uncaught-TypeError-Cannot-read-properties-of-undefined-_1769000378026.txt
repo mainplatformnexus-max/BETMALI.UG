@@ -1,0 +1,48 @@
+Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+    at MobileMatchCard.tsx:224:40
+    at Array.map (<anonymous>)
+    at MobileMatchCard (MobileMatchCard.tsx:217:34)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=76b952d3:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=76b952d3:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=76b952d3:15924:22)
+    at HTMLUnknownElement.callCallback2 (chunk-R6S4VRB5.js?v=76b952d3:3674:22)
+    at Object.invokeGuardedCallbackDev (chunk-R6S4VRB5.js?v=76b952d3:3699:24)
+    at invokeGuardedCallback (chunk-R6S4VRB5.js?v=76b952d3:3733:39)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=76b952d3:19765:15)Understand this error
+chunk-R6S4VRB5.js?v=76b952d3:14032 The above error occurred in the <MobileMatchCard> component:
+
+    at MobileMatchCard (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/components/MobileMatchCard.tsx:26:28)
+    at div
+    at div
+    at MobileOddsTable (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/components/MobileOddsTable.tsx:27:44)
+    at div
+    at div
+    at div
+    at Index (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/pages/Index.tsx:39:43)
+    at RenderedRoute (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4088:5)
+    at Routes (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4558:5)
+    at Router (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:4501:15)
+    at BrowserRouter (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=76b952d3:5247:5)
+    at BetSettlementProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/contexts/BetSettlementContext.tsx:29:41)
+    at VirtualBetslipProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/contexts/VirtualBetslipContext.tsx:28:42)
+    at BetslipProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/contexts/BetslipContext.tsx:28:35)
+    at AuthProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/src/contexts/AuthContext.tsx:33:32)
+    at Provider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/chunk-IYRVR4LC.js?v=76b952d3:38:15)
+    at TooltipProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=76b952d3:62:5)
+    at QueryClientProvider (https://e372db7a-e70b-4e86-a6a0-8edbe5bb43b3-00-1fe4l2jdzlaoc.spock.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=76b952d3:2934:3)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+logCapturedError @ chunk-R6S4VRB5.js?v=76b952d3:14032Understand this error
+chunk-R6S4VRB5.js?v=76b952d3:19413 Uncaught TypeError: Cannot read properties of undefined (reading 'map')
+    at MobileMatchCard.tsx:224:40
+    at Array.map (<anonymous>)
+    at MobileMatchCard (MobileMatchCard.tsx:217:34)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=76b952d3:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=76b952d3:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=76b952d3:15924:22)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=76b952d3:19753:22)
+    at performUnitOfWork (chunk-R6S4VRB5.js?v=76b952d3:19198:20)
+    at workLoopSync (chunk-R6S4VRB5.js?v=76b952d3:19137:13)
+    at renderRootSync (chunk-R6S4VRB5.js?v=76b952d3:19116:15)Understand this error

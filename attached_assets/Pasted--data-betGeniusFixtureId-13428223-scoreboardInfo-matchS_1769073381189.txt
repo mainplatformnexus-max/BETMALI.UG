@@ -1,0 +1,136 @@
+{
+  "data": {
+    "betGeniusFixtureId": "13428223",
+    "scoreboardInfo": {
+      "matchStatus": "InPlay",
+      "currentPhase": "SecondHalf",
+      "penaltiesPhase": false,
+      "phase": "64' ",
+      "awayScore": 1,
+      "homeScore": 2,
+      "startTimesFirstHalf": "2026-01-22T07:42:29.702+00:00",
+      "startTimesSecondHalf": "2026-01-22T08:48:49.115+00:00",
+      "startTimesExtraTimeFirstHalf": "",
+      "startTimesExtraTimeSecondHalf": ""
+    },
+    "matchInfo": {
+      "roundId": "1419944",
+      "roundName": "Group Stage",
+      "scheduledStartTime": "2026-01-22T07:30:00+00:00",
+      "venueName": null,
+      "seasonId": "169278",
+      "seasonName": "2025/2026 India India Bengal Super League",
+      "homeTeam": {
+        "fullName": "Kopa Tigers Birbhum",
+        "competitorId": "1715594",
+        "details": {
+          "abbreviation": "KOP"
+        }
+      },
+      "awayTeam": {
+        "fullName": "Medinipur",
+        "competitorId": "1715597",
+        "details": {
+          "abbreviation": "MED"
+        }
+      },
+      "playedPhases": [
+        "H1",
+        "H2",
+        "HL"
+      ]
+    },
+    "court": {
+      "matchActions": [
+        {
+          "sportId": "10",
+          "id": "532",
+          "type": "FreeKick",
+          "subType": "DangerousAttack",
+          "teamId": "1715594",
+          "isConfirmed": true,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "timestamp": "2026-01-22T09:07:42.155",
+          "actionDetails": {
+            "state": "DangerousAttack",
+            "taker": null,
+            "fouled": null,
+            "fouler": null
+          },
+          "gameTime": "01:03:53",
+          "competitorContributions": []
+        },
+        {
+          "sportId": "10",
+          "id": "530",
+          "type": "DangerStateChanged",
+          "subType": "DangerousAttack",
+          "teamId": "1715594",
+          "isConfirmed": true,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "timestamp": "2026-01-22T09:07:02.359",
+          "actionDetails": {
+            "state": "DangerousAttack"
+          },
+          "gameTime": "01:03:13",
+          "competitorContributions": []
+        },
+        {
+          "sportId": "10",
+          "id": "526",
+          "type": "Goal",
+          "subType": null,
+          "teamId": "1715597",
+          "isConfirmed": true,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "timestamp": "2026-01-22T09:06:18.215",
+          "actionDetails": {
+            "isOwn": false,
+            "player": null,
+            "penalty": false,
+            "bodyPart": null,
+            "location": null,
+            "assistingPlayer": null
+          },
+          "gameTime": "01:02:29",
+          "competitorContributions": []
+        },
+        {
+          "sportId": "10",
+          "id": "525",
+          "type": "Shot",
+          "subType": "OnTarget",
+          "teamId": "1715597",
+          "isConfirmed": true,
+          "phase": "Regular",
+          "phaseQualifier": "Second Period",
+          "timestamp": "2026-01-22T09:06:18.215",
+          "actionDetails": {
+            "player": null,
+            "blocked": null,
+            "bodyPart": null,
+            "location": null,
+            "onTarget": true,
+            "hitWoodwork": null,
+            "savedByGoalkeeper": null
+          },
+          "gameTime": "01:02:29",
+          "competitorContributions": []
+        }
+      ]
+    }
+  },
+  "sport": "Football",
+  "sportId": "10",
+  "competitionId": "23993",
+  "availableTabs": {
+    "court": true,
+    "teamStats": true,
+    "playByPlay": true,
+    "lineups": false
+  },
+  "source": "multisport-game-trackers-data-call"
+}

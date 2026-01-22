@@ -1,0 +1,54 @@
+MobileMatchCard.tsx:189 Uncaught TypeError: Cannot read properties of undefined (reading 'slice')
+    at MobileMatchCard (MobileMatchCard.tsx:189:33)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=79f92523:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=79f92523:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=79f92523:15924:22)
+    at HTMLUnknownElement.callCallback2 (chunk-R6S4VRB5.js?v=79f92523:3674:22)
+    at Object.invokeGuardedCallbackDev (chunk-R6S4VRB5.js?v=79f92523:3699:24)
+    at invokeGuardedCallback (chunk-R6S4VRB5.js?v=79f92523:3733:39)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=79f92523:19765:15)
+    at performUnitOfWork (chunk-R6S4VRB5.js?v=79f92523:19198:20)
+    at workLoopSync (chunk-R6S4VRB5.js?v=79f92523:19137:13)Understand this error
+chunk-R6S4VRB5.js?v=79f92523:14032 The above error occurred in the <MobileMatchCard> component:
+
+    at MobileMatchCard (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/components/MobileMatchCard.tsx?t=1769069754787:26:28)
+    at div
+    at div
+    at MobileOddsTable (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/components/MobileOddsTable.tsx?t=1769069754787:27:44)
+    at div
+    at div
+    at div
+    at div
+    at Provider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/chunk-IYRVR4LC.js?v=79f92523:38:15)
+    at TooltipProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=79f92523:62:5)
+    at https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/components/ui/sidebar.tsx:50:72
+    at div
+    at div
+    at Index
+    at RenderedRoute (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=79f92523:4088:5)
+    at Routes (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=79f92523:4558:5)
+    at Router (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=79f92523:4501:15)
+    at BrowserRouter (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/react-router-dom.js?v=79f92523:5247:5)
+    at BetSettlementProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/contexts/BetSettlementContext.tsx:29:41)
+    at VirtualBetslipProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/contexts/VirtualBetslipContext.tsx:28:42)
+    at BetslipProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/contexts/BetslipContext.tsx:28:35)
+    at AuthProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/src/contexts/AuthContext.tsx:33:32)
+    at Provider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/chunk-IYRVR4LC.js?v=79f92523:38:15)
+    at TooltipProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/@radix-ui_react-tooltip.js?v=79f92523:62:5)
+    at QueryClientProvider (https://45a558ab-4bc0-4154-8bfb-7131b93914c0-00-2pyaf5e6piudy.janeway.replit.dev/node_modules/.vite/deps/@tanstack_react-query.js?v=79f92523:2934:3)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+logCapturedError @ chunk-R6S4VRB5.js?v=79f92523:14032Understand this error
+chunk-R6S4VRB5.js?v=79f92523:19413 Uncaught TypeError: Cannot read properties of undefined (reading 'slice')
+    at MobileMatchCard (MobileMatchCard.tsx:189:33)
+    at renderWithHooks (chunk-R6S4VRB5.js?v=79f92523:11548:26)
+    at updateFunctionComponent (chunk-R6S4VRB5.js?v=79f92523:14582:28)
+    at beginWork (chunk-R6S4VRB5.js?v=79f92523:15924:22)
+    at beginWork$1 (chunk-R6S4VRB5.js?v=79f92523:19753:22)
+    at performUnitOfWork (chunk-R6S4VRB5.js?v=79f92523:19198:20)
+    at workLoopSync (chunk-R6S4VRB5.js?v=79f92523:19137:13)
+    at renderRootSync (chunk-R6S4VRB5.js?v=79f92523:19116:15)
+    at recoverFromConcurrentError (chunk-R6S4VRB5.js?v=79f92523:18736:28)
+    at performConcurrentWorkOnRoot (chunk-R6S4VRB5.js?v=79f92523:18684:30)

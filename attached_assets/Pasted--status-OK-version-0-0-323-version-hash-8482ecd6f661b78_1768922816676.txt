@@ -1,0 +1,795 @@
+{
+  "status": "OK",
+  "version": "0.0.323",
+  "version_hash": "8482ecd6f661b786af6c03fd266e737107935033",
+  "ts": "2026-01-20T15:25:57.40501800Z",
+  "data": {
+    "matches": [
+      {
+        "item_id": 1014322,
+        "item_daily_id": 220,
+        "item_status": 4,
+        "item_time": "2026-01-20T18:30:00+03:00",
+        "home": "V-Chelsea",
+        "away": "V-Liverpool",
+        "item_name": "V-Chelsea / V-Liverpool",
+        "item_league": "Premier",
+        "odds": {
+          "1": {
+            "id": 1,
+            "type": "1X2",
+            "odds": {
+              "1": {
+                "id": 1,
+                "odds_name": "1",
+                "odds_val": 2.2
+              },
+              "2": {
+                "id": 2,
+                "odds_name": "X",
+                "odds_val": 3.05
+              },
+              "3": {
+                "id": 3,
+                "odds_name": "2",
+                "odds_val": 3.1
+              },
+              "4": {
+                "id": 4,
+                "odds_name": "1X",
+                "odds_val": 1.35
+              },
+              "5": {
+                "id": 5,
+                "odds_name": "X2",
+                "odds_val": 1.55
+              }
+            }
+          },
+          "2": {
+            "id": 2,
+            "type": "1X2HT",
+            "odds": {
+              "6": {
+                "id": 6,
+                "odds_name": "1",
+                "odds_val": 3.15
+              },
+              "7": {
+                "id": 7,
+                "odds_name": "X",
+                "odds_val": 1.85
+              },
+              "8": {
+                "id": 8,
+                "odds_name": "2",
+                "odds_val": 4
+              },
+              "9": {
+                "id": 9,
+                "odds_name": "1X",
+                "odds_val": 1.25
+              },
+              "10": {
+                "id": 10,
+                "odds_name": "X2",
+                "odds_val": 1.35
+              }
+            }
+          },
+          "3": {
+            "id": 3,
+            "type": "U/O",
+            "odds": {
+              "11": {
+                "id": 11,
+                "odds_name": "U1.5",
+                "odds_val": 3.45
+              },
+              "12": {
+                "id": 12,
+                "odds_name": "O1.5",
+                "odds_val": 1.25
+              }
+            }
+          },
+          "4": {
+            "id": 4,
+            "type": "U/O",
+            "odds": {
+              "13": {
+                "id": 13,
+                "odds_name": "U2.5",
+                "odds_val": 1.8
+              },
+              "14": {
+                "id": 14,
+                "odds_name": "O2.5",
+                "odds_val": 1.95
+              }
+            }
+          },
+          "5": {
+            "id": 5,
+            "type": "U/O",
+            "odds": {
+              "15": {
+                "id": 15,
+                "odds_name": "U3.5",
+                "odds_val": 1.25
+              },
+              "16": {
+                "id": 16,
+                "odds_name": "O3.5",
+                "odds_val": 3.75
+              }
+            }
+          },
+          "6": {
+            "id": 6,
+            "type": "U/O",
+            "odds": {
+              "17": {
+                "id": 17,
+                "odds_name": "U4.5",
+                "odds_val": 1.05
+              },
+              "18": {
+                "id": 18,
+                "odds_name": "O4.5",
+                "odds_val": 7
+              }
+            }
+          },
+          "7": {
+            "id": 7,
+            "type": "Correct score",
+            "odds": {
+              "22": {
+                "id": 22,
+                "odds_name": "0:0",
+                "odds_val": 11
+              },
+              "26": {
+                "id": 26,
+                "odds_name": "0:1",
+                "odds_val": 10
+              },
+              "27": {
+                "id": 27,
+                "odds_name": "0:2",
+                "odds_val": 12
+              }
+            }
+          },
+          "8": {
+            "id": 8,
+            "type": "Correct score",
+            "odds": {
+              "19": {
+                "id": 19,
+                "odds_name": "1:0",
+                "odds_val": 7.5
+              },
+              "23": {
+                "id": 23,
+                "odds_name": "1:1",
+                "odds_val": 7.5
+              },
+              "25": {
+                "id": 25,
+                "odds_name": "1:2",
+                "odds_val": 11
+              }
+            }
+          },
+          "9": {
+            "id": 9,
+            "type": "Correct score",
+            "odds": {
+              "20": {
+                "id": 20,
+                "odds_name": "2:0",
+                "odds_val": 9
+              },
+              "21": {
+                "id": 21,
+                "odds_name": "2:1",
+                "odds_val": 7
+              },
+              "24": {
+                "id": 24,
+                "odds_name": "2:2",
+                "odds_val": 11
+              }
+            }
+          },
+          "10": {
+            "id": 10,
+            "type": "Correct score",
+            "odds": {
+              "28": {
+                "id": 28,
+                "odds_name": "2:0",
+                "odds_val": 4.2
+              }
+            }
+          },
+          "11": {
+            "id": 11,
+            "type": "Goal",
+            "odds": {
+              "29": {
+                "id": 29,
+                "odds_name": "Goal-Goal",
+                "odds_val": 1.85
+              },
+              "30": {
+                "id": 30,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.85
+              }
+            }
+          },
+          "12": {
+            "id": 12,
+            "type": "Goal HT",
+            "odds": {
+              "31": {
+                "id": 31,
+                "odds_name": "Goal-Goal",
+                "odds_val": 5
+              },
+              "32": {
+                "id": 32,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.15
+              }
+            }
+          }
+        }
+      },
+      {
+        "item_id": 1014323,
+        "item_daily_id": 221,
+        "item_status": 4,
+        "item_time": "2026-01-20T18:35:00+03:00",
+        "home": "V-Lazio",
+        "away": "V-Roma",
+        "item_name": "V-Lazio / V-Roma",
+        "item_league": "Serie A",
+        "odds": {
+          "1": {
+            "id": 1,
+            "type": "1X2",
+            "odds": {
+              "1": {
+                "id": 1,
+                "odds_name": "1",
+                "odds_val": 3
+              },
+              "2": {
+                "id": 2,
+                "odds_name": "X",
+                "odds_val": 3.05
+              },
+              "3": {
+                "id": 3,
+                "odds_name": "2",
+                "odds_val": 2.25
+              },
+              "4": {
+                "id": 4,
+                "odds_name": "1X",
+                "odds_val": 1.6
+              },
+              "5": {
+                "id": 5,
+                "odds_name": "X2",
+                "odds_val": 1.35
+              }
+            }
+          },
+          "2": {
+            "id": 2,
+            "type": "1X2HT",
+            "odds": {
+              "6": {
+                "id": 6,
+                "odds_name": "1",
+                "odds_val": 4.15
+              },
+              "7": {
+                "id": 7,
+                "odds_name": "X",
+                "odds_val": 2
+              },
+              "8": {
+                "id": 8,
+                "odds_name": "2",
+                "odds_val": 2.75
+              },
+              "9": {
+                "id": 9,
+                "odds_name": "1X",
+                "odds_val": 1.4
+              },
+              "10": {
+                "id": 10,
+                "odds_name": "X2",
+                "odds_val": 1.2
+              }
+            }
+          },
+          "3": {
+            "id": 3,
+            "type": "U/O",
+            "odds": {
+              "11": {
+                "id": 11,
+                "odds_name": "U1.5",
+                "odds_val": 3.65
+              },
+              "12": {
+                "id": 12,
+                "odds_name": "O1.5",
+                "odds_val": 1.25
+              }
+            }
+          },
+          "4": {
+            "id": 4,
+            "type": "U/O",
+            "odds": {
+              "13": {
+                "id": 13,
+                "odds_name": "U2.5",
+                "odds_val": 1.8
+              },
+              "14": {
+                "id": 14,
+                "odds_name": "O2.5",
+                "odds_val": 1.9
+              }
+            }
+          },
+          "5": {
+            "id": 5,
+            "type": "U/O",
+            "odds": {
+              "15": {
+                "id": 15,
+                "odds_name": "U3.5",
+                "odds_val": 1.25
+              },
+              "16": {
+                "id": 16,
+                "odds_name": "O3.5",
+                "odds_val": 3.7
+              }
+            }
+          },
+          "6": {
+            "id": 6,
+            "type": "U/O",
+            "odds": {
+              "17": {
+                "id": 17,
+                "odds_name": "U4.5",
+                "odds_val": 1.05
+              },
+              "18": {
+                "id": 18,
+                "odds_name": "O4.5",
+                "odds_val": 6.7
+              }
+            }
+          },
+          "7": {
+            "id": 7,
+            "type": "Correct score",
+            "odds": {
+              "22": {
+                "id": 22,
+                "odds_name": "0:0",
+                "odds_val": 13
+              },
+              "26": {
+                "id": 26,
+                "odds_name": "0:1",
+                "odds_val": 9
+              },
+              "27": {
+                "id": 27,
+                "odds_name": "0:2",
+                "odds_val": 9
+              }
+            }
+          },
+          "8": {
+            "id": 8,
+            "type": "Correct score",
+            "odds": {
+              "19": {
+                "id": 19,
+                "odds_name": "1:0",
+                "odds_val": 10
+              },
+              "23": {
+                "id": 23,
+                "odds_name": "1:1",
+                "odds_val": 7
+              },
+              "25": {
+                "id": 25,
+                "odds_name": "1:2",
+                "odds_val": 8.5
+              }
+            }
+          },
+          "9": {
+            "id": 9,
+            "type": "Correct score",
+            "odds": {
+              "20": {
+                "id": 20,
+                "odds_name": "2:0",
+                "odds_val": 12
+              },
+              "21": {
+                "id": 21,
+                "odds_name": "2:1",
+                "odds_val": 9.5
+              },
+              "24": {
+                "id": 24,
+                "odds_name": "2:2",
+                "odds_val": 10.5
+              }
+            }
+          },
+          "10": {
+            "id": 10,
+            "type": "Correct score",
+            "odds": {
+              "28": {
+                "id": 28,
+                "odds_name": "2:0",
+                "odds_val": 4
+              }
+            }
+          },
+          "11": {
+            "id": 11,
+            "type": "Goal",
+            "odds": {
+              "29": {
+                "id": 29,
+                "odds_name": "Goal-Goal",
+                "odds_val": 1.8
+              },
+              "30": {
+                "id": 30,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.9
+              }
+            }
+          },
+          "12": {
+            "id": 12,
+            "type": "Goal HT",
+            "odds": {
+              "31": {
+                "id": 31,
+                "odds_name": "Goal-Goal",
+                "odds_val": 5
+              },
+              "32": {
+                "id": 32,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.15
+              }
+            }
+          }
+        }
+      },
+      {
+        "item_id": 1014324,
+        "item_daily_id": 222,
+        "item_status": 4,
+        "item_time": "2026-01-20T18:40:00+03:00",
+        "home": "V-Wolfsburg",
+        "away": "V-Dortmund",
+        "item_name": "V-Wolfsburg / V-Dortmund",
+        "item_league": "Bundesliga",
+        "odds": {
+          "1": {
+            "id": 1,
+            "type": "1X2",
+            "odds": {
+              "1": {
+                "id": 1,
+                "odds_name": "1",
+                "odds_val": 2.8
+              },
+              "2": {
+                "id": 2,
+                "odds_name": "X",
+                "odds_val": 2.95
+              },
+              "3": {
+                "id": 3,
+                "odds_name": "2",
+                "odds_val": 2.45
+              },
+              "4": {
+                "id": 4,
+                "odds_name": "1X",
+                "odds_val": 1.5
+              },
+              "5": {
+                "id": 5,
+                "odds_name": "X2",
+                "odds_val": 1.4
+              }
+            }
+          },
+          "2": {
+            "id": 2,
+            "type": "1X2HT",
+            "odds": {
+              "6": {
+                "id": 6,
+                "odds_name": "1",
+                "odds_val": 3.95
+              },
+              "7": {
+                "id": 7,
+                "odds_name": "X",
+                "odds_val": 1.9
+              },
+              "8": {
+                "id": 8,
+                "odds_name": "2",
+                "odds_val": 3.05
+              },
+              "9": {
+                "id": 9,
+                "odds_name": "1X",
+                "odds_val": 1.35
+              },
+              "10": {
+                "id": 10,
+                "odds_name": "X2",
+                "odds_val": 1.2
+              }
+            }
+          },
+          "3": {
+            "id": 3,
+            "type": "U/O",
+            "odds": {
+              "11": {
+                "id": 11,
+                "odds_name": "U1.5",
+                "odds_val": 3.55
+              },
+              "12": {
+                "id": 12,
+                "odds_name": "O1.5",
+                "odds_val": 1.25
+              }
+            }
+          },
+          "4": {
+            "id": 4,
+            "type": "U/O",
+            "odds": {
+              "13": {
+                "id": 13,
+                "odds_name": "U2.5",
+                "odds_val": 1.8
+              },
+              "14": {
+                "id": 14,
+                "odds_name": "O2.5",
+                "odds_val": 1.9
+              }
+            }
+          },
+          "5": {
+            "id": 5,
+            "type": "U/O",
+            "odds": {
+              "15": {
+                "id": 15,
+                "odds_name": "U3.5",
+                "odds_val": 1.25
+              },
+              "16": {
+                "id": 16,
+                "odds_name": "O3.5",
+                "odds_val": 3.75
+              }
+            }
+          },
+          "6": {
+            "id": 6,
+            "type": "U/O",
+            "odds": {
+              "17": {
+                "id": 17,
+                "odds_name": "U4.5",
+                "odds_val": 1.1
+              },
+              "18": {
+                "id": 18,
+                "odds_name": "O4.5",
+                "odds_val": 6.9
+              }
+            }
+          },
+          "7": {
+            "id": 7,
+            "type": "Correct score",
+            "odds": {
+              "22": {
+                "id": 22,
+                "odds_name": "0:0",
+                "odds_val": 12
+              },
+              "26": {
+                "id": 26,
+                "odds_name": "0:1",
+                "odds_val": 8
+              },
+              "27": {
+                "id": 27,
+                "odds_name": "0:2",
+                "odds_val": 9.5
+              }
+            }
+          },
+          "8": {
+            "id": 8,
+            "type": "Correct score",
+            "odds": {
+              "19": {
+                "id": 19,
+                "odds_name": "1:0",
+                "odds_val": 9.5
+              },
+              "23": {
+                "id": 23,
+                "odds_name": "1:1",
+                "odds_val": 7
+              },
+              "25": {
+                "id": 25,
+                "odds_name": "1:2",
+                "odds_val": 9
+              }
+            }
+          },
+          "9": {
+            "id": 9,
+            "type": "Correct score",
+            "odds": {
+              "20": {
+                "id": 20,
+                "odds_name": "2:0",
+                "odds_val": 11.5
+              },
+              "21": {
+                "id": 21,
+                "odds_name": "2:1",
+                "odds_val": 9
+              },
+              "24": {
+                "id": 24,
+                "odds_name": "2:2",
+                "odds_val": 10
+              }
+            }
+          },
+          "10": {
+            "id": 10,
+            "type": "Correct score",
+            "odds": {
+              "28": {
+                "id": 28,
+                "odds_name": "2:0",
+                "odds_val": 4.1
+              }
+            }
+          },
+          "11": {
+            "id": 11,
+            "type": "Goal",
+            "odds": {
+              "29": {
+                "id": 29,
+                "odds_name": "Goal-Goal",
+                "odds_val": 1.8
+              },
+              "30": {
+                "id": 30,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.9
+              }
+            }
+          },
+          "12": {
+            "id": 12,
+            "type": "Goal HT",
+            "odds": {
+              "31": {
+                "id": 31,
+                "odds_name": "Goal-Goal",
+                "odds_val": 5
+              },
+              "32": {
+                "id": 32,
+                "odds_name": "Goal-NoGoal",
+                "odds_val": 1.15
+              }
+            }
+          }
+        }
+      }
+    ],
+    "results": [
+      {
+        "id": 1014320,
+        "daily_id": 218,
+        "status": 5,
+        "event_time": "2026-01-20T18:20:00+03:00",
+        "home": "V-Inter",
+        "away": "V-Juventus",
+        "league": "Serie A",
+        "result_ft": {
+          "home": 4,
+          "away": 1
+        },
+        "result_ht": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      {
+        "id": 1014319,
+        "daily_id": 217,
+        "status": 5,
+        "event_time": "2026-01-20T18:15:00+03:00",
+        "home": "V-Real.M",
+        "away": "V-Barcelona",
+        "league": "Primera",
+        "result_ft": {
+          "home": 1,
+          "away": 2
+        },
+        "result_ht": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      {
+        "id": 1014318,
+        "daily_id": 216,
+        "status": 5,
+        "event_time": "2026-01-20T18:10:00+03:00",
+        "home": "V-Everton",
+        "away": "V-Liverpool",
+        "league": "Premier",
+        "result_ft": {
+          "home": 1,
+          "away": 2
+        },
+        "result_ht": {
+          "home": 1,
+          "away": 2
+        }
+      }
+    ]
+  }
+}
